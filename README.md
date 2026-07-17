@@ -16,7 +16,7 @@ A high-performance transit routing, booking, and system verification platform. I
 ## Prerequisites
 
 Before starting, ensure you have the following installed on your machine:
-- **Node.js** (v18 or higher) & **npm**
+- **Node.js** (v20.19.0 or higher; Node v22.12.0+ recommended for Vite 7) & **npm**
 - **Python** (v3.9 or higher) & **pip**
 - **PostgreSQL** database server running locally
 
